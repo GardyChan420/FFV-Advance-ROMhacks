@@ -1,0 +1,10 @@
+# copyrighted game data and save files: never commit these
+roms/
+saves/
+*.gba
+*.sav
+# build / scratch output
+__pycache__/
+*.pyc
+out.txt
+*.ppm

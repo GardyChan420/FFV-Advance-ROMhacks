@@ -1,0 +1,48 @@
+In Final Fantasy V (https://www.google.com/search?kgmid=%2Fm%2F0dw33&q=Derive+the+full+formula+for+unarmed+thing+final+fantasy+v), all physical and magical attacks are built on a single universal base equation, which is then modified step-by-step for unarmed combat. [1] (https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_damage_formulas), [2] (https://sullla.com/FF/SM1.html)
+The master formula for an unarmed Monk (Barehanded) is:
+\(\text{Damage\ per\ Fist}=\Big(3+(\text{Level}\times 2)+\text{rand}\big(0,\lfloor (\text{Level}\times 2)/8\rfloor \big)-\text{Defense}\Big)\times \Big(\lfloor (\text{Level}\times \min (\text{Strength},99))/256\rfloor +2\Big)\)
+
+Step-by-Step Derivation
+
+
+1. The Universal Base Formula
+
+Every standard attack in FFV starts with three integer variables: [1] (https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_damage_formulas)
+\(\text{Damage}=\min \Big(9999,\ \max \big(0,\ (A-D)\big)\times M\Big)\)
+• A (Attack): The raw power of the strike.
+• D (Defense): The target's relevant defense stat.
+• M (Multiplier): How many times that net attack power is multiplied based on your stats and level.
+• (Note: FFV uses integer division throughout, meaning every fraction is rounded down / truncated immediately.) [1] (https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_damage_formulas), [2] (https://sullla.com/FF/SM1.html)
+
+2. Default Unarmed Parameters (Without Barehanded)
+
+If a regular job (like a Knight or White Mage) attacks with empty hands, the game treats "Unarmed" as a weapon with 3 Attack: [1] (https://finalfantasy.fandom.com/wiki/Unarmed_(Final_Fantasy_V))
+• \(A = 3 + \text{rand}(0, \lfloor\text{Level} / 4\rfloor)\)
+• D = Target Defense
+• M = 2 (A flat multiplier—Strength does not scale normal bare fists at all). [1] (https://finalfantasy.fandom.com/wiki/Unarmed_(Final_Fantasy_V))
+
+3. Applying the Monk's "Barehanded" Ability
+
+Being a Monk (or equipping the Barehanded support ability, or mastering Monk on a Freelancer/Mime) overrides the default fist parameters: [1] (https://finalfantasy.fandom.com/wiki/Unarmed_(Final_Fantasy_V))
+• Upgraded A: Adds (Level × 2) to base Attack and scales the variance:
+\(A=3+(\text{Level}\times 2)+\text{rand}\big(0,\lfloor (\text{Level}\times 2)/8\rfloor \big)\)
+(Notice that \(\lfloor(\text{Level} \times 2)/8\rfloor\) is mathematically identical to \(\lfloor\text{Level}/4\rfloor\), though the game's code explicitly computes Level × 2 first.)
+• Upgraded M: Unlocks Strength scaling:
+\(M=\lfloor (\text{Level}\times \text{Strength})/256\rfloor +2\)
+(Unlike swords or axes, which divide by 128, unarmed attacks divide by 256—meaning each fist has half the stat multiplier of a weapon, balanced out by attacking twice.) [1] (https://gamefaqs.gamespot.com/snes/588331-final-fantasy-v/faqs/30040), [2] (https://kwhazit.ucoz.net/trans/ff5/weapons.html), [3] (https://sullla.com/FF/SM1.html), [4] (https://finalfantasy.fandom.com/wiki/Unarmed_(Final_Fantasy_V))
+
+4. Two-Handed Execution & Optional Modifiers
+
+Once A, D, and M are set, the game runs through final battle checks in exact order: [1] (https://sullla.com/FF/SM1.html)
+1. Accessory (A): If Kaiser Knuckles are equipped (with Barehanded), add +50 directly to A.
+2. Row (M): If the attacker is in the Back Row, \(M = \lfloor M / 2 \rfloor\).
+3. Commands (A or M): !Focus doubles A; Berserk increases A by 1.5× (\(\lfloor A \times 3 / 2 \rfloor\)).
+4. Critical Hit (A & D): Unarmed strikes have an innate 8% crit rate. If triggered, A = A × 2 and D = 0.
+5. Dual Strikes: If both hands are empty, the game executes this entire pipeline twice—once for the right hand and once for the left hand, rolling the random variance and 8% crit check independently for each punch. [1] (https://sullla.com/FF/SM1.html), [2] (https://kwhazit.ucoz.net/trans/ff5/weapons.html), [3] (https://lparchive.org/Final-Fantasy-V-Advance-(by-Dr-Pepper)/Update%2006/), [4] (https://finalfantasy.fandom.com/wiki/Unarmed_(Final_Fantasy_V))
+
+Plugging in Your Numbers (Level = 20, Strength = 100)
+
+1. Stat Cap: \(\min(100, 99) = 99\)
+2. Attack (A): \(3 + (20 \times 2) + \text{rand}(0, \lfloor 40 / 8 \rfloor) = 43 + \text{rand}(0, 5) \rightarrow \mathbf{43\text{ to }48}\)
+3. Multiplier (M): \(\lfloor(20 \times 99) / 256\rfloor + 2 = \lfloor 1980 / 256 \rfloor + 2 = 7 + 2 = \mathbf{9}\)
+4. Result (at 0 Defense): \((43\text{ to }48 - 0) \times 9 = \mathbf{387\text{ to }432}\) per hand.

@@ -1,0 +1,15 @@
+run 600
+shot s0.ppm
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+shot s1.ppm

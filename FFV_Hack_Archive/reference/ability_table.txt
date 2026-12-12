@@ -1,0 +1,257 @@
+# ability ID | name (text ID = 0x11E3+ID) | name string ROM addr | data entry ROM addr | 8 data bytes
+00  Fire               3B0812  149E7C  03 01 01 00 00 04 00 82
+01  Blizzard           3B0817  149E84  03 02 02 00 00 04 00 82
+02  Thunder            3B0820  149E8C  03 03 04 00 00 04 00 82
+03  Poison             3B0828  149E94  03 04 08 04 00 04 00 81
+04  Silence            3B082F  149E9C  04 05 00 04 00 02 00 81
+05  Sleep              3B0837  149EA4  04 06 00 40 00 04 00 82
+06  Fira               3B083D  149EAC  04 07 01 00 00 04 00 85
+07  Blizzara           3B0842  149EB4  04 08 02 00 00 04 00 85
+08  Thundara           3B084B  149EBC  04 09 04 00 00 04 00 85
+09  Drain              3B0854  149EC4  05 0a 00 40 00 04 00 86
+0A  Break              3B085A  149ECC  03 0b 00 40 00 04 00 88
+0B  Bio                3B0860  149ED4  05 0c 08 00 00 04 00 83
+0C  Firaga             3B0864  149EDC  05 0d 01 00 00 04 00 8f
+0D  Blizzaga           3B086B  149EE4  05 0e 02 00 00 04 00 8f
+0E  Thundaga           3B0874  149EEC  05 0f 04 00 00 04 00 8f
+0F  Holy               3B087D  149EF4  05 10 10 00 00 02 00 8a
+10  Flare              3B0882  149EFC  05 11 00 80 00 04 00 9e
+11  Osmose             3B0888  149F04  05 12 00 20 00 04 00 81
+12  Cure               3B088F  149F0C  10 00 0f 00 b0 02 00 04
+13  Libra              3B0894  149F14  1d 78 00 00 38 02 00 01
+14  Poisona            3B089A  149F1C  19 fb ff ff 30 02 00 02
+15  Silence            3B08A2  149F24  13 4b 5a 04 b8 02 00 02
+16  Protect            3B08AA  149F2C  14 80 00 40 30 02 00 03
+17  Mini               3B08B2  149F34  15 5a 00 10 b8 02 00 05
+18  Cura               3B08B7  149F3C  10 00 2d 00 b0 02 00 09
+19  Raise              3B08BC  149F44  1a 32 00 01 34 02 00 1d
+1A  Confuse            3B08C2  149F4C  13 4b 00 10 38 02 00 04
+1B  Blink              3B08CA  149F54  13 80 00 02 30 02 00 06
+1C  Shell              3B08D0  149F5C  14 80 00 20 30 02 00 05
+1D  Esuna              3B08D6  149F64  19 8a 0b ff 34 02 00 0a
+1E  Curaga             3B08DC  149F6C  11 00 b4 00 b0 02 00 1b
+1F  Reflect            3B08E3  149F74  14 80 9a 80 30 02 00 0f
+20  Berserk            3B08EB  149F7C  13 80 a0 08 30 02 00 08
+21  Arise              3B08F3  149F84  1a 63 00 10 34 02 00 32
+22  Holy               3B08F9  149F8C  06 00 f1 10 38 02 00 14
+23  Dispel             3B08FE  149F94  19 f7 f4 02 38 02 00 8c
+24  Fire               3B0905  149F9C  06 00 0f 01 b8 04 00 04
+25  Blizzard           3B090A  149FA4  06 00 0f 02 b8 04 00 04
+26  Thunder            3B0913  149FAC  06 00 0f 04 b8 04 00 04
+27  Poison             3B091B  149FB4  12 63 00 04 38 04 00 02
+28  Sleep              3B0922  149FBC  13 5a 00 40 b8 04 00 03
+29  Toad               3B0928  149FC4  15 50 00 20 b8 04 00 08
+2A  Fira               3B092D  149FCC  06 00 32 01 b8 04 00 0a
+2B  Blizzara           3B0932  149FD4  06 00 32 02 b8 04 00 0a
+2C  Thundara           3B093B  149FDC  06 00 32 04 b8 04 00 0a
+2D  Drain              3B0944  149FE4  0d 4b 2d 00 38 04 00 8d
+2E  Break              3B094A  149FEC  12 4b 00 40 38 04 00 0f
+2F  Bio                3B0950  149FF4  0c 08 69 ff b8 04 00 10
+30  Firaga             3B0954  149FFC  06 00 b9 01 b8 04 00 19
+31  Blizzaga           3B095B  14A004  06 00 b9 02 b8 04 00 19
+32  Thundaga           3B0964  14A00C  06 00 b9 04 b8 04 00 19
+33  Flare              3B096D  14A014  08 00 fe 00 38 04 00 27
+34  Death              3B0973  14A01C  17 50 00 80 38 04 00 1d
+35  Osmose             3B0979  14A024  0e 63 08 00 38 04 00 81
+36  Speed              3B0980  14A02C  1e 00 00 00 00 08 00 81
+37  Slow               3B0986  14A034  16 5f f7 04 38 08 00 03
+38  Regen              3B098B  14A03C  14 80 00 01 30 08 00 03
+39  Mute               3B0991  14A044  1f 64 00 00 40 08 00 83
+3A  Haste              3B0996  14A04C  16 80 fb 08 30 08 00 05
+3B  Float              3B099C  14A054  12 80 80 08 b0 08 00 0a
+3C  Gravity            3B09A2  14A05C  07 63 08 00 38 08 00 09
+3D  Stop               3B09AA  14A064  14 5a 5a 10 38 08 00 08
+3E  Teleport           3B09AF  14A06C  20 64 00 00 00 08 00 8f
+3F  Comet              3B09B8  14A074  09 00 08 00 38 08 00 87
+40  Slowga             3B09BE  14A07C  16 50 f7 04 48 08 00 09
+41  Return             3B09C5  14A084  21 64 00 00 00 08 00 81
+42  Graviga            3B09CC  14A08C  07 63 0e 00 38 08 00 12
+43  Hastega            3B09D4  14A094  16 80 fb 08 40 08 00 0f
+44  Old                3B09DC  14A09C  13 5a 00 80 38 08 00 04
+45  Meteor             3B09E0  14A0A4  09 00 0e 00 48 08 03 aa
+46  <44>uick           3B09E7  14A0AC  22 64 00 00 00 08 00 cd
+47  Banish             3B09ED  14A0B4  18 32 00 00 38 08 00 14
+48  Chocobo            3B09F4  14A0BC  00 00 00 00 28 10 00 84
+49  Sylph              3B09FC  14A0C4  00 00 00 00 28 10 00 88
+4A  Remora             3B0A02  14A0CC  00 00 00 00 28 10 00 82
+4B  Shiva              3B0A09  14A0D4  00 00 00 00 48 10 00 8a
+4C  Ramuh              3B0A0F  14A0DC  00 00 00 00 48 10 00 8c
+4D  Ifrit              3B0A15  14A0E4  00 00 00 00 48 10 00 8b
+4E  Titan              3B0A1B  14A0EC  00 00 00 00 48 10 00 99
+4F  Golem              3B0A21  14A0F4  00 00 00 00 40 10 00 92
+50  Catoblepas         3B0A27  14A0FC  00 00 00 00 28 10 00 a1
+51  Carbuncle          3B0A32  14A104  00 00 00 00 40 10 00 ad
+52  Syldra             3B0A3C  14A10C  00 00 00 00 48 10 00 a0
+53  Odin               3B0A43  14A114  00 00 00 00 48 10 00 b0
+54  Phoenix            3B0A48  14A11C  00 00 00 00 24 10 00 e3
+55  Leviathan          3B0A50  14A124  00 00 00 00 48 10 00 a7
+56  Bahamut            3B0A5A  14A12C  00 00 00 00 48 10 00 c2
+57  Sinewy Etude       3B0A62  14A134  5e 00 00 80 00 20 00 80
+58  Swift Song         3B0A6F  14A13C  5e 00 00 40 00 20 00 80
+59  Mighty March       3B0A7A  14A144  14 80 00 01 40 20 00 80
+5A  Mana's Paean       3B0A87  14A14C  5e 00 00 10 00 20 00 80
+5B  Hero's Rime        3B0A94  14A154  5e 00 00 08 00 20 00 80
+5C  Requiem            3B0AA0  14A15C  5f 01 e1 ff 48 20 00 80
+5D  Romeo's Ballad     3B0AA8  14A164  14 63 78 10 48 20 00 80
+5E  Alluring Air       3B0AB7  14A16C  13 63 00 10 48 20 00 80
+5F  Choco Kick         3B0AC4  14A174  0a 64 1e 00 38 10 00 84
+60  Whisperwind        3B0ACF  14A17C  1b 00 1e 00 28 10 00 88
+61  Constrict          3B0ADB  14A184  13 64 78 20 28 10 00 82
+62  Diamond Dust       3B0AE5  14A18C  06 00 26 02 48 10 00 8a
+63  <3c>udgment Bolt   3B0AF2  14A194  06 00 35 04 48 10 00 8c
+64  Hellfire           3B0B00  14A19C  06 00 2d 01 48 10 00 8b
+65  Gaia's Wrath       3B0B09  14A1A4  2d 00 6e 20 48 10 00 99
+66  Earthen Wall       3B0B16  14A1AC  23 63 32 00 00 10 00 92
+67  Demon Eye          3B0B23  14A1B4  12 63 00 40 28 10 00 a1
+68  Ruby Light         3B0B2D  14A1BC  14 80 9a 80 40 10 00 ad
+69  Thunderstorm       3B0B38  14A1C4  06 00 a5 40 48 10 00 a0
+6A  <41>antetsuken     3B0B45  14A1CC  18 80 00 00 48 10 00 b0
+6B  Flames of Rebirth  3B0B51  14A1D4  06 00 69 01 48 10 00 e3
+6C  Tsunami            3B0B63  14A1DC  06 00 c3 80 48 10 00 a7
+6D  Mega Flare         3B0B6B  14A1E4  06 00 fa 00 48 10 00 c2
+6E  Fat Chocobo        3B0B76  14A1EC  0a 80 4b 00 38 10 00 84
+6F  Gungnir            3B0B82  14A1F4  0a 80 ff 00 48 10 00 b0
+70  Flames of Rebirth  3B0B8A  14A1FC  1a 80 e0 10 24 10 00 80
+71  Drain Spear        3B0B9C  14A204  0d 80 2d 00 38 00 00 80
+72  Osmose Lance       3B0BA8  14A20C  0e 80 04 00 38 00 00 80
+73  Egg Chop           3B0BB5  14A214  7f 00 00 00 28 10 00 80
+74  Silver Harp        3B0BBE  14A21C  07 63 01 00 08 20 00 80
+75  Dream Harp         3B0BCA  14A224  07 63 02 40 00 20 00 80
+76  Lamia's Harp       3B0BD5  14A22C  07 63 03 10 00 20 00 80
+77  Apollo's Harp      3B0BE2  14A234  6c 00 4b 11 00 00 00 80
+78  Dummy              3B0BF0  14A23C  00 00 00 00 00 00 00 80
+79  Mystery Waltz      3B0BF6  14A244  0e 80 08 00 38 04 00 80
+7A  <3c>itterbug       3B0C04  14A24C  0d 80 2d 00 38 04 00 80
+7B  Tempting Tango     3B0C0E  14A254  13 80 00 10 38 02 00 80
+7C  Magic Shell        3B0C1D  14A25C  14 80 00 20 30 02 00 80
+7D  Sword Dance        3B0C29  14A264  1c 01 02 00 00 00 00 00
+7E  Ice Aura           3B0C35  14A26C  1c 02 01 00 00 00 00 00
+7F  Entangle           3B0C3E  14A274  13 80 78 20 38 00 00 80
+80  Attack             3B0C47  14A27C  01 00 00 00 38 01 80 80
+81  Special Technique  3B0C4E  14A284  02 00 00 00 38 01 80 80
+82  Doom               3B0C60  14A28C  29 80 1e 10 38 01 40 8a
+83  Roulette           3B0C65  14A294  17 63 00 80 3c 01 40 81
+84  Aqua Breath        3B0C6E  14A29C  6c 00 4b 40 48 01 40 a6
+85  Level <43> Death   3B0C7A  14A2A4  4b 05 00 80 48 01 40 16
+86  Level <42> Graviga 3B0C88  14A2AC  4d 04 0c 00 48 01 40 09
+87  Level <3a> Old     3B0C98  14A2B4  4c 02 00 80 48 01 40 0b
+88  Level <40> Flare   3B0CA4  14A2BC  4e 03 fe 00 48 01 40 12
+89  Pond's Chorus      3B0CB2  14A2C4  12 42 00 20 38 01 40 85
+8A  Lilliputian Lyric  3B0CC0  14A2CC  12 42 00 10 38 01 40 85
+8B  Flash              3B0CD2  14A2D4  12 4b 00 01 48 01 40 87
+8C  Time Slip          3B0CD8  14A2DC  13 5a 00 c0 38 01 40 89
+8D  Moon Flute         3B0CE2  14A2E4  13 80 00 08 40 01 40 83
+8E  Death Claw         3B0CED  14A2EC  3d 42 78 20 38 01 40 95
+8F  Aero               3B0CF8  14A2F4  06 00 14 40 b8 01 40 04
+90  Aera               3B0CFD  14A2FC  06 00 32 40 b8 01 40 0a
+91  Aeroga             3B0D02  14A304  06 00 8c 40 b8 01 40 18
+92  Flame Thrower      3B0D09  14A30C  06 00 32 01 38 01 40 85
+93  Goblin Punch       3B0D17  14A314  50 80 03 00 38 01 40 80
+94  Dark Spark         3B0D24  14A31C  51 42 40 00 38 01 40 1b
+95  Off<26>Guard       3B0D2F  14A324  51 50 20 00 38 01 40 13
+96  Transfusion        3B0D39  14A32C  55 00 00 80 20 01 40 8d
+97  Mind Blast         3B0D45  14A334  58 80 50 2d 38 01 40 06
+98  <38>ampire         3B0D50  14A33C  6d 63 02 00 38 01 40 82
+99  Magic Hammer       3B0D58  14A344  53 4b 08 00 38 01 40 83
+9A  Mighty Guard       3B0D65  14A34C  27 08 00 60 40 01 40 48
+9B  Self<26>Destruct   3B0D72  14A354  2b 00 10 80 28 01 40 81
+9C  <23><23><23>       3B0D80  14A35C  54 63 00 00 38 01 40 83
+9D  <37><3f><3f><3f> Needles 3B0D84  14A364  28 80 e8 03 38 01 40 99
+9E  White Wind         3B0D91  14A36C  5a 00 00 00 40 01 40 9c
+9F  Missile            3B0D9C  14A374  07 4b 0c 00 38 01 40 87
+A0  Ribbit             3B0DA4  14A37C  15 80 00 20 30 01 80 85
+A1  Level Down         3B0DAB  14A384  71 00 00 00 04 01 80 80
+A2  Flee               3B0DB6  14A38C  44 00 00 00 04 01 80 80
+A3  Stalker Technique  3B0DBB  14A394  61 00 00 00 bc 01 00 80
+A4  Biblos Technique   3B0DCD  14A39C  62 00 00 00 bc 01 00 80
+A5  Wrong Way          3B0DDE  14A3A4  27 80 00 00 00 01 00 80
+A6  Grand Cross        3B0DE8  14A3AC  63 00 00 00 48 01 00 80
+A7  Delta Attack       3B0DF4  14A3B4  0b 00 e3 40 b8 01 00 1e
+A8  Interceptor        3B0E01  14A3BC  65 80 80 80 bc 01 00 80
+A9  Barrier Change     3B0E0D  14A3C4  00 00 00 00 00 01 00 80
+AA  Re<26>Form         3B0E1C  14A3CC  00 00 00 00 38 00 00 80
+AB  Wind Slash         3B0E24  14A3D4  06 00 32 40 48 01 80 80
+AC  Invincibility      3B0E2F  14A3DC  00 00 00 00 04 01 80 80
+AD  Search             3B0E3D  14A3E4  66 00 00 00 b8 01 00 00
+AE  <37><3f><3f> Gs    3B0E44  14A3EC  19 f7 ff ff 48 01 80 0a
+AF  <38>anish          3B0E4B  14A3F4  27 80 00 00 04 01 80 80
+B0  Reaper's Sword     3B0E52  14A3FC  2e 63 4b 80 38 01 80 80
+B1  Punishment         3B0E61  14A404  27 80 00 00 b8 01 80 80
+B2  Blaster            3B0E6C  14A40C  2c 80 78 20 38 01 80 0a
+B3  Beak               3B0E74  14A414  12 32 00 40 38 01 80 80
+B4  Embrace            3B0E7A  14A41C  5c 42 00 40 38 01 80 80
+B5  Spore              3B0E82  14A424  12 4b 00 04 b8 01 80 80
+B6  Poison Breath      3B0E88  14A42C  0b 08 cb 04 48 01 80 80
+B7  Danse Macabre      3B0E96  14A434  5d 80 00 00 2c 01 80 80
+B8  <41>ombie Powder   3B0EA4  14A43C  5d 80 00 00 2c 01 80 80
+B9  <41>ombie Breath   3B0EB2  14A444  3f 00 05 00 48 01 80 80
+BA  Paraclete          3B0EC0  14A44C  4f 32 00 02 3c 01 80 80
+BB  Entice             3B0ECA  14A454  13 4b 00 10 b8 01 80 80
+BC  Entangle           3B0ED1  14A45C  13 4b 78 20 38 01 80 80
+BD  Rainbow Wind       3B0EDA  14A464  57 01 7f 04 b8 01 80 80
+BE  Dancehall Daze     3B0EE7  14A46C  13 4b 00 40 38 01 80 80
+BF  Gamma Ray          3B0EF6  14A474  14 4b 5a 10 b8 01 80 00
+C0  White Hole         3B0F00  14A47C  12 63 00 c0 38 01 80 e3
+C1  Needle             3B0F0B  14A484  2c 01 78 04 38 01 80 80
+C2  Maelstrom          3B0F12  14A48C  0f 63 00 00 48 01 80 80
+C3  Bone               3B0F1C  14A494  0f 32 00 00 38 01 80 80
+C4  Tail Screw         3B0F21  14A49C  0f 63 00 00 28 01 80 80
+C5  Digestive Acid     3B0F2C  14A4A4  0c 00 1e 78 38 01 80 80
+C6  Rocket Punch       3B0F3B  14A4AC  07 63 08 10 38 01 80 80
+C7  Mustard Bomb       3B0F48  14A4B4  0c 00 4b 78 38 01 80 80
+C8  Almagest           3B0F55  14A4BC  0c 10 b4 78 48 01 80 b2
+C9  <44>uicksand       3B0F5E  14A4C4  0c 20 0f ff 48 01 80 80
+CA  Atomic Ray         3B0F68  14A4CC  06 00 44 01 48 01 80 00
+CB  Frostbite          3B0F73  14A4D4  06 00 14 02 48 01 80 00
+CC  Ice Storm          3B0F7D  14A4DC  06 00 8c 02 48 01 80 80
+CD  Frost              3B0F87  14A4E4  0c 02 3c 78 48 01 80 80
+CE  Electrocute        3B0F8D  14A4EC  06 00 14 04 38 01 80 00
+CF  Earth Shaker       3B0F99  14A4F4  2d 00 78 20 48 01 80 80
+D0  <41>antetsuken     3B0FA6  14A4FC  09 00 08 40 78 01 80 80
+D1  Tidal Wave         3B0FB2  14A504  06 00 c3 80 48 01 80 80
+D2  Mega Flare         3B0FBD  14A50C  06 00 f0 00 48 01 80 00
+D3  Dischord           3B0FC8  14A514  51 50 80 00 b8 01 80 80
+D4  Web                3B0FD1  14A51C  16 63 f7 04 b8 01 80 80
+D5  Slimer             3B0FD5  14A524  52 63 f7 04 b8 01 80 80
+D6  Earthquake         3B0FDC  14A52C  2d 00 9b 20 48 01 80 80
+D7  Attack             3B0FE7  14A534  6f 00 00 00 38 80 80 80
+D8  Panacea            3B0FEE  14A53C  19 8a 03 ff b0 01 80 80
+D9  Image              3B0FF6  14A544  13 80 00 02 20 01 80 80
+DA  Breath Wing        3B0FFC  14A54C  2a 40 04 00 48 01 80 80
+DB  Blaze              3B1008  14A554  2a 01 04 00 48 01 80 80
+DC  Lightning          3B100E  14A55C  2a 04 04 00 48 01 80 80
+DD  Wave Cannon        3B1018  14A564  2a 00 08 ff 48 01 80 80
+DE  Chain Detonation   3B1024  14A56C  01 00 00 00 38 01 80 80
+DF  Status Recovery    3B1035  14A574  11 00 87 00 b0 01 00 80
+E0  Senescent Beam     3B1045  14A57C  07 4b 08 80 28 01 80 80
+E1  Giga Flare         3B1054  14A584  08 00 ff 00 48 01 80 80
+E2  Encircle           3B105F  14A58C  29 42 00 80 28 01 80 85
+E3  Wormhole           3B1068  14A594  70 80 00 80 bc 01 80 80
+E4  Possess            3B1071  14A59C  29 63 00 80 28 01 80 80
+E5  Reverse Polarity   3B1079  14A5A4  40 63 80 00 48 01 80 80
+E6  Magnet             3B108A  14A5AC  40 63 40 00 a8 01 80 80
+E7  Mirror             3B1091  14A5B4  00 00 00 00 b8 01 00 80
+E8  <3c>ump            3B1098  14A5BC  0a 80 69 00 38 01 00 80
+E9  Banish             3B109D  14A5C4  27 80 00 00 00 08 00 80
+EA  Hurricane          3B10A4  14A5CC  0f 63 00 00 38 01 00 80
+EB  Evil Eye           3B10AE  14A5D4  12 63 00 40 38 01 00 80
+EC  Item               3B10B7  14A5DC  67 00 00 00 4c 01 00 80
+ED  Item               3B10BC  14A5E4  6a 00 00 00 00 00 00 80
+EE  Item               3B10C1  14A5EC  60 00 00 00 04 00 00 80
+EF  Item               3B10C6  14A5F4  68 00 00 00 bc 01 00 80
+F0  Item               3B10CB  14A5FC  00 00 00 00 00 00 00 00 <EMPTY DATA>
+F1  Item               3B10D0  14A604  00 00 00 00 00 00 00 00 <EMPTY DATA>
+F2  Item               3B10D5  14A60C  7e 00 0e 00 48 08 03 aa
+F3  Drain Touch        3B10DA  14A614  87 00 50 00 38 01 80 8f
+F4  Dark Haze          3B10E6  14A61C  13 4b 7d 90 48 01 80 92
+F5  Deep Freeze        3B10F0  14A624  8a 10 be 02 38 01 80 a6
+F6  Evil Mist          3B10FC  14A62C  88 04 be 08 48 01 80 a6
+F7  Meltdown           3B1106  14A634  8b 08 be 01 a8 01 80 a6
+F8  Hellwind           3B110F  14A63C  88 40 be 40 48 01 80 a6
+F9  Chaos Drive        3B1118  14A644  89 20 be 04 48 01 80 a6
+FA  Curse              3B1124  14A64C  8c 00 00 00 b8 01 80 aa
+FB  Dark Flare         3B112A  14A654  08 00 c8 00 48 01 80 b4
+FC  Doomsday           3B1135  14A65C  8d 00 fe 00 48 01 80 c2
+FD  First Rank         3B113E  14A664  00 00 00 00 00 00 00 00 <EMPTY DATA>
+FE  Second Rank        3B1149  14A66C  00 00 00 00 00 00 00 00 <EMPTY DATA>
+FF  Third Rank         3B1155  14A674  00 00 00 00 00 00 00 00 <EMPTY DATA>

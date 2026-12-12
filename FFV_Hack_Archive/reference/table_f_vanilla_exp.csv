@@ -1,0 +1,256 @@
+Level,f(Level) total EXP to level up from Level,source
+1,10,vanilla ROM table 0x145A28
+2,33,vanilla ROM table 0x145A28
+3,74,vanilla ROM table 0x145A28
+4,140,vanilla ROM table 0x145A28
+5,241,vanilla ROM table 0x145A28
+6,389,vanilla ROM table 0x145A28
+7,599,vanilla ROM table 0x145A28
+8,888,vanilla ROM table 0x145A28
+9,1276,vanilla ROM table 0x145A28
+10,1786,vanilla ROM table 0x145A28
+11,2441,vanilla ROM table 0x145A28
+12,3269,vanilla ROM table 0x145A28
+13,4299,vanilla ROM table 0x145A28
+14,5564,vanilla ROM table 0x145A28
+15,7097,vanilla ROM table 0x145A28
+16,8936,vanilla ROM table 0x145A28
+17,11120,vanilla ROM table 0x145A28
+18,13691,vanilla ROM table 0x145A28
+19,16693,vanilla ROM table 0x145A28
+20,20173,vanilla ROM table 0x145A28
+21,24180,vanilla ROM table 0x145A28
+22,28765,vanilla ROM table 0x145A28
+23,33983,vanilla ROM table 0x145A28
+24,39890,vanilla ROM table 0x145A28
+25,46546,vanilla ROM table 0x145A28
+26,54012,vanilla ROM table 0x145A28
+27,62352,vanilla ROM table 0x145A28
+28,71632,vanilla ROM table 0x145A28
+29,81921,vanilla ROM table 0x145A28
+30,93291,vanilla ROM table 0x145A28
+31,105815,vanilla ROM table 0x145A28
+32,119569,vanilla ROM table 0x145A28
+33,134633,vanilla ROM table 0x145A28
+34,151087,vanilla ROM table 0x145A28
+35,169015,vanilla ROM table 0x145A28
+36,188503,vanilla ROM table 0x145A28
+37,209640,vanilla ROM table 0x145A28
+38,232517,vanilla ROM table 0x145A28
+39,257227,vanilla ROM table 0x145A28
+40,283867,vanilla ROM table 0x145A28
+41,312534,vanilla ROM table 0x145A28
+42,343330,vanilla ROM table 0x145A28
+43,376357,vanilla ROM table 0x145A28
+44,411722,vanilla ROM table 0x145A28
+45,449533,vanilla ROM table 0x145A28
+46,489900,vanilla ROM table 0x145A28
+47,532937,vanilla ROM table 0x145A28
+48,578759,vanilla ROM table 0x145A28
+49,627485,vanilla ROM table 0x145A28
+50,679235,vanilla ROM table 0x145A28
+51,734131,vanilla ROM table 0x145A28
+52,792300,vanilla ROM table 0x145A28
+53,853869,vanilla ROM table 0x145A28
+54,918969,vanilla ROM table 0x145A28
+55,987732,vanilla ROM table 0x145A28
+56,1060294,vanilla ROM table 0x145A28
+57,1136793,vanilla ROM table 0x145A28
+58,1217368,vanilla ROM table 0x145A28
+59,1302163,vanilla ROM table 0x145A28
+60,1391323,vanilla ROM table 0x145A28
+61,1484995,vanilla ROM table 0x145A28
+62,1583329,vanilla ROM table 0x145A28
+63,1686478,vanilla ROM table 0x145A28
+64,1794597,vanilla ROM table 0x145A28
+65,1907843,vanilla ROM table 0x145A28
+66,2026376,vanilla ROM table 0x145A28
+67,2150358,vanilla ROM table 0x145A28
+68,2279955,vanilla ROM table 0x145A28
+69,2415333,vanilla ROM table 0x145A28
+70,2556663,vanilla ROM table 0x145A28
+71,2704116,vanilla ROM table 0x145A28
+72,2857867,vanilla ROM table 0x145A28
+73,3018093,vanilla ROM table 0x145A28
+74,3184974,vanilla ROM table 0x145A28
+75,3358692,vanilla ROM table 0x145A28
+76,3539432,vanilla ROM table 0x145A28
+77,3727380,vanilla ROM table 0x145A28
+78,3922726,vanilla ROM table 0x145A28
+79,4125661,vanilla ROM table 0x145A28
+80,4336381,vanilla ROM table 0x145A28
+81,4555081,vanilla ROM table 0x145A28
+82,4781961,vanilla ROM table 0x145A28
+83,5017223,vanilla ROM table 0x145A28
+84,5261071,vanilla ROM table 0x145A28
+85,5513712,vanilla ROM table 0x145A28
+86,5775354,vanilla ROM table 0x145A28
+87,6046210,vanilla ROM table 0x145A28
+88,6326493,vanilla ROM table 0x145A28
+89,6616420,vanilla ROM table 0x145A28
+90,6916210,vanilla ROM table 0x145A28
+91,7226084,vanilla ROM table 0x145A28
+92,7546266,vanilla ROM table 0x145A28
+93,7876982,vanilla ROM table 0x145A28
+94,8218461,vanilla ROM table 0x145A28
+95,8570934,vanilla ROM table 0x145A28
+96,8934635,vanilla ROM table 0x145A28
+97,9309800,vanilla ROM table 0x145A28
+98,9696668,vanilla ROM table 0x145A28
+99,10095480,extrapolated (same formula)
+100,10506480,extrapolated (same formula)
+101,10929913,extrapolated (same formula)
+102,11366028,extrapolated (same formula)
+103,11815076,extrapolated (same formula)
+104,12277310,extrapolated (same formula)
+105,12752986,extrapolated (same formula)
+106,13242362,extrapolated (same formula)
+107,13745699,extrapolated (same formula)
+108,14263260,extrapolated (same formula)
+109,14795311,extrapolated (same formula)
+110,15342121,extrapolated (same formula)
+111,15903959,extrapolated (same formula)
+112,16481099,extrapolated (same formula)
+113,17073816,extrapolated (same formula)
+114,17682389,extrapolated (same formula)
+115,18307097,extrapolated (same formula)
+116,18948224,extrapolated (same formula)
+117,19606055,extrapolated (same formula)
+118,20280878,extrapolated (same formula)
+119,20972983,extrapolated (same formula)
+120,21682663,extrapolated (same formula)
+121,22410213,extrapolated (same formula)
+122,23155930,extrapolated (same formula)
+123,23920115,extrapolated (same formula)
+124,24703070,extrapolated (same formula)
+125,25505101,extrapolated (same formula)
+126,26326515,extrapolated (same formula)
+127,27167622,extrapolated (same formula)
+128,28028734,extrapolated (same formula)
+129,28910166,extrapolated (same formula)
+130,29812236,extrapolated (same formula)
+131,30735263,extrapolated (same formula)
+132,31679569,extrapolated (same formula)
+133,32645480,extrapolated (same formula)
+134,33633322,extrapolated (same formula)
+135,34643425,extrapolated (same formula)
+136,35676121,extrapolated (same formula)
+137,36731745,extrapolated (same formula)
+138,37810634,extrapolated (same formula)
+139,38913127,extrapolated (same formula)
+140,40039567,extrapolated (same formula)
+141,41190297,extrapolated (same formula)
+142,42365665,extrapolated (same formula)
+143,43566019,extrapolated (same formula)
+144,44791712,extrapolated (same formula)
+145,46043098,extrapolated (same formula)
+146,47320533,extrapolated (same formula)
+147,48624377,extrapolated (same formula)
+148,49954991,extrapolated (same formula)
+149,51312740,extrapolated (same formula)
+150,52697990,extrapolated (same formula)
+151,54111109,extrapolated (same formula)
+152,55552470,extrapolated (same formula)
+153,57022446,extrapolated (same formula)
+154,58521414,extrapolated (same formula)
+155,60049752,extrapolated (same formula)
+156,61607842,extrapolated (same formula)
+157,63196068,extrapolated (same formula)
+158,64814815,extrapolated (same formula)
+159,66464473,extrapolated (same formula)
+160,68145433,extrapolated (same formula)
+161,69858088,extrapolated (same formula)
+162,71602834,extrapolated (same formula)
+163,73380070,extrapolated (same formula)
+164,75190197,extrapolated (same formula)
+165,77033618,extrapolated (same formula)
+166,78910739,extrapolated (same formula)
+167,80821968,extrapolated (same formula)
+168,82767717,extrapolated (same formula)
+169,84748398,extrapolated (same formula)
+170,86764428,extrapolated (same formula)
+171,88816224,extrapolated (same formula)
+172,90904207,extrapolated (same formula)
+173,93028800,extrapolated (same formula)
+174,95190429,extrapolated (same formula)
+175,97389522,extrapolated (same formula)
+176,99626510,extrapolated (same formula)
+177,101901825,extrapolated (same formula)
+178,104215903,extrapolated (same formula)
+179,106569181,extrapolated (same formula)
+180,108962101,extrapolated (same formula)
+181,111395104,extrapolated (same formula)
+182,113868636,extrapolated (same formula)
+183,116383145,extrapolated (same formula)
+184,118939081,extrapolated (same formula)
+185,121536897,extrapolated (same formula)
+186,124177047,extrapolated (same formula)
+187,126859990,extrapolated (same formula)
+188,129586185,extrapolated (same formula)
+189,132356095,extrapolated (same formula)
+190,135170185,extrapolated (same formula)
+191,138028922,extrapolated (same formula)
+192,140932776,extrapolated (same formula)
+193,143882219,extrapolated (same formula)
+194,146877726,extrapolated (same formula)
+195,149919774,extrapolated (same formula)
+196,153008843,extrapolated (same formula)
+197,156145415,extrapolated (same formula)
+198,159329975,extrapolated (same formula)
+199,162563010,extrapolated (same formula)
+200,165845010,extrapolated (same formula)
+201,169176466,extrapolated (same formula)
+202,172557873,extrapolated (same formula)
+203,175989728,extrapolated (same formula)
+204,179472530,extrapolated (same formula)
+205,183006781,extrapolated (same formula)
+206,186592985,extrapolated (same formula)
+207,190231649,extrapolated (same formula)
+208,193923282,extrapolated (same formula)
+209,197668396,extrapolated (same formula)
+210,201467506,extrapolated (same formula)
+211,205321127,extrapolated (same formula)
+212,209229779,extrapolated (same formula)
+213,213193983,extrapolated (same formula)
+214,217214264,extrapolated (same formula)
+215,221291147,extrapolated (same formula)
+216,225425162,extrapolated (same formula)
+217,229616840,extrapolated (same formula)
+218,233866715,extrapolated (same formula)
+219,238175323,extrapolated (same formula)
+220,242543203,extrapolated (same formula)
+221,246970896,extrapolated (same formula)
+222,251458945,extrapolated (same formula)
+223,256007897,extrapolated (same formula)
+224,260618300,extrapolated (same formula)
+225,265290706,extrapolated (same formula)
+226,270025668,extrapolated (same formula)
+227,274823742,extrapolated (same formula)
+228,279685486,extrapolated (same formula)
+229,284611461,extrapolated (same formula)
+230,289602231,extrapolated (same formula)
+231,294658361,extrapolated (same formula)
+232,299780419,extrapolated (same formula)
+233,304968977,extrapolated (same formula)
+234,310224607,extrapolated (same formula)
+235,315547885,extrapolated (same formula)
+236,320939389,extrapolated (same formula)
+237,326399700,extrapolated (same formula)
+238,331929401,extrapolated (same formula)
+239,337529077,extrapolated (same formula)
+240,343199317,extrapolated (same formula)
+241,348940710,extrapolated (same formula)
+242,354753850,extrapolated (same formula)
+243,360639331,extrapolated (same formula)
+244,366597752,extrapolated (same formula)
+245,372629713,extrapolated (same formula)
+246,378735816,extrapolated (same formula)
+247,384916667,extrapolated (same formula)
+248,391172873,extrapolated (same formula)
+249,397505045,extrapolated (same formula)
+250,403913795,extrapolated (same formula)
+251,410399737,extrapolated (same formula)
+252,416963490,extrapolated (same formula)
+253,423605673,extrapolated (same formula)
+254,430326909,extrapolated (same formula)
+255,437127822,extrapolated (same formula)

@@ -1,0 +1,15 @@
+run 600
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 300

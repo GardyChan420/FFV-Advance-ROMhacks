@@ -1,0 +1,256 @@
+11e3 ptr@3724f0 str@3b0812  Fire
+11e4 ptr@3724f4 str@3b0817  Blizzard
+11e5 ptr@3724f8 str@3b0820  Thunder
+11e6 ptr@3724fc str@3b0828  Poison
+11e7 ptr@372500 str@3b082f  Silence
+11e8 ptr@372504 str@3b0837  Sleep
+11e9 ptr@372508 str@3b083d  Fira
+11ea ptr@37250c str@3b0842  Blizzara
+11eb ptr@372510 str@3b084b  Thundara
+11ec ptr@372514 str@3b0854  Drain
+11ed ptr@372518 str@3b085a  Break
+11ee ptr@37251c str@3b0860  Bio
+11ef ptr@372520 str@3b0864  Firaga
+11f0 ptr@372524 str@3b086b  Blizzaga
+11f1 ptr@372528 str@3b0874  Thundaga
+11f2 ptr@37252c str@3b087d  Holy
+11f3 ptr@372530 str@3b0882  Flare
+11f4 ptr@372534 str@3b0888  Osmose
+11f5 ptr@372538 str@3b088f  Cure
+11f6 ptr@37253c str@3b0894  Libra
+11f7 ptr@372540 str@3b089a  Poisona
+11f8 ptr@372544 str@3b08a2  Silence
+11f9 ptr@372548 str@3b08aa  Protect
+11fa ptr@37254c str@3b08b2  Mini
+11fb ptr@372550 str@3b08b7  Cura
+11fc ptr@372554 str@3b08bc  Raise
+11fd ptr@372558 str@3b08c2  Confuse
+11fe ptr@37255c str@3b08ca  Blink
+11ff ptr@372560 str@3b08d0  Shell
+1200 ptr@372564 str@3b08d6  Esuna
+1201 ptr@372568 str@3b08dc  Curaga
+1202 ptr@37256c str@3b08e3  Reflect
+1203 ptr@372570 str@3b08eb  Berserk
+1204 ptr@372574 str@3b08f3  Arise
+1205 ptr@372578 str@3b08f9  Holy
+1206 ptr@37257c str@3b08fe  Dispel
+1207 ptr@372580 str@3b0905  Fire
+1208 ptr@372584 str@3b090a  Blizzard
+1209 ptr@372588 str@3b0913  Thunder
+120a ptr@37258c str@3b091b  Poison
+120b ptr@372590 str@3b0922  Sleep
+120c ptr@372594 str@3b0928  Toad
+120d ptr@372598 str@3b092d  Fira
+120e ptr@37259c str@3b0932  Blizzara
+120f ptr@3725a0 str@3b093b  Thundara
+1210 ptr@3725a4 str@3b0944  Drain
+1211 ptr@3725a8 str@3b094a  Break
+1212 ptr@3725ac str@3b0950  Bio
+1213 ptr@3725b0 str@3b0954  Firaga
+1214 ptr@3725b4 str@3b095b  Blizzaga
+1215 ptr@3725b8 str@3b0964  Thundaga
+1216 ptr@3725bc str@3b096d  Flare
+1217 ptr@3725c0 str@3b0973  Death
+1218 ptr@3725c4 str@3b0979  Osmose
+1219 ptr@3725c8 str@3b0980  Speed
+121a ptr@3725cc str@3b0986  Slow
+121b ptr@3725d0 str@3b098b  Regen
+121c ptr@3725d4 str@3b0991  Mute
+121d ptr@3725d8 str@3b0996  Haste
+121e ptr@3725dc str@3b099c  Float
+121f ptr@3725e0 str@3b09a2  Gravity
+1220 ptr@3725e4 str@3b09aa  Stop
+1221 ptr@3725e8 str@3b09af  Teleport
+1222 ptr@3725ec str@3b09b8  Comet
+1223 ptr@3725f0 str@3b09be  Slowga
+1224 ptr@3725f4 str@3b09c5  Return
+1225 ptr@3725f8 str@3b09cc  Graviga
+1226 ptr@3725fc str@3b09d4  Hastega
+1227 ptr@372600 str@3b09dc  Old
+1228 ptr@372604 str@3b09e0  Meteor
+1229 ptr@372608 str@3b09e7  <44>uick
+122a ptr@37260c str@3b09ed  Banish
+122b ptr@372610 str@3b09f4  Chocobo
+122c ptr@372614 str@3b09fc  Sylph
+122d ptr@372618 str@3b0a02  Remora
+122e ptr@37261c str@3b0a09  Shiva
+122f ptr@372620 str@3b0a0f  Ramuh
+1230 ptr@372624 str@3b0a15  Ifrit
+1231 ptr@372628 str@3b0a1b  Titan
+1232 ptr@37262c str@3b0a21  Golem
+1233 ptr@372630 str@3b0a27  Catoblepas
+1234 ptr@372634 str@3b0a32  Carbuncle
+1235 ptr@372638 str@3b0a3c  Syldra
+1236 ptr@37263c str@3b0a43  Odin
+1237 ptr@372640 str@3b0a48  Phoenix
+1238 ptr@372644 str@3b0a50  Leviathan
+1239 ptr@372648 str@3b0a5a  Bahamut
+123a ptr@37264c str@3b0a62  Sinewy Etude
+123b ptr@372650 str@3b0a6f  Swift Song
+123c ptr@372654 str@3b0a7a  Mighty March
+123d ptr@372658 str@3b0a87  Mana's Paean
+123e ptr@37265c str@3b0a94  Hero's Rime
+123f ptr@372660 str@3b0aa0  Requiem
+1240 ptr@372664 str@3b0aa8  Romeo's Ballad
+1241 ptr@372668 str@3b0ab7  Alluring Air
+1242 ptr@37266c str@3b0ac4  Choco Kick
+1243 ptr@372670 str@3b0acf  Whisperwind
+1244 ptr@372674 str@3b0adb  Constrict
+1245 ptr@372678 str@3b0ae5  Diamond Dust
+1246 ptr@37267c str@3b0af2  <3c>udgment Bolt
+1247 ptr@372680 str@3b0b00  Hellfire
+1248 ptr@372684 str@3b0b09  Gaia's Wrath
+1249 ptr@372688 str@3b0b16  Earthen Wall
+124a ptr@37268c str@3b0b23  Demon Eye
+124b ptr@372690 str@3b0b2d  Ruby Light
+124c ptr@372694 str@3b0b38  Thunderstorm
+124d ptr@372698 str@3b0b45  <41>antetsuken
+124e ptr@37269c str@3b0b51  Flames of Rebirth
+124f ptr@3726a0 str@3b0b63  Tsunami
+1250 ptr@3726a4 str@3b0b6b  Mega Flare
+1251 ptr@3726a8 str@3b0b76  Fat Chocobo
+1252 ptr@3726ac str@3b0b82  Gungnir
+1253 ptr@3726b0 str@3b0b8a  Flames of Rebirth
+1254 ptr@3726b4 str@3b0b9c  Drain Spear
+1255 ptr@3726b8 str@3b0ba8  Osmose Lance
+1256 ptr@3726bc str@3b0bb5  Egg Chop
+1257 ptr@3726c0 str@3b0bbe  Silver Harp
+1258 ptr@3726c4 str@3b0bca  Dream Harp
+1259 ptr@3726c8 str@3b0bd5  Lamia's Harp
+125a ptr@3726cc str@3b0be2  Apollo's Harp
+125b ptr@3726d0 str@3b0bf0  Dummy
+125c ptr@3726d4 str@3b0bf6  Mystery Waltz
+125d ptr@3726d8 str@3b0c04  <3c>itterbug
+125e ptr@3726dc str@3b0c0e  Tempting Tango
+125f ptr@3726e0 str@3b0c1d  Magic Shell
+1260 ptr@3726e4 str@3b0c29  Sword Dance
+1261 ptr@3726e8 str@3b0c35  Ice Aura
+1262 ptr@3726ec str@3b0c3e  Entangle
+1263 ptr@3726f0 str@3b0c47  Attack
+1264 ptr@3726f4 str@3b0c4e  Special Technique
+1265 ptr@3726f8 str@3b0c60  Doom
+1266 ptr@3726fc str@3b0c65  Roulette
+1267 ptr@372700 str@3b0c6e  Aqua Breath
+1268 ptr@372704 str@3b0c7a  Level <43> Death
+1269 ptr@372708 str@3b0c88  Level <42> Graviga
+126a ptr@37270c str@3b0c98  Level <3a> Old
+126b ptr@372710 str@3b0ca4  Level <40> Flare
+126c ptr@372714 str@3b0cb2  Pond's Chorus
+126d ptr@372718 str@3b0cc0  Lilliputian Lyric
+126e ptr@37271c str@3b0cd2  Flash
+126f ptr@372720 str@3b0cd8  Time Slip
+1270 ptr@372724 str@3b0ce2  Moon Flute
+1271 ptr@372728 str@3b0ced  Death Claw
+1272 ptr@37272c str@3b0cf8  Aero
+1273 ptr@372730 str@3b0cfd  Aera
+1274 ptr@372734 str@3b0d02  Aeroga
+1275 ptr@372738 str@3b0d09  Flame Thrower
+1276 ptr@37273c str@3b0d17  Goblin Punch
+1277 ptr@372740 str@3b0d24  Dark Spark
+1278 ptr@372744 str@3b0d2f  Off<26>Guard
+1279 ptr@372748 str@3b0d39  Transfusion
+127a ptr@37274c str@3b0d45  Mind Blast
+127b ptr@372750 str@3b0d50  <38>ampire
+127c ptr@372754 str@3b0d58  Magic Hammer
+127d ptr@372758 str@3b0d65  Mighty Guard
+127e ptr@37275c str@3b0d72  Self<26>Destruct
+127f ptr@372760 str@3b0d80  <23><23><23>
+1280 ptr@372764 str@3b0d84  <37><3f><3f><3f> Needles
+1281 ptr@372768 str@3b0d91  White Wind
+1282 ptr@37276c str@3b0d9c  Missile
+1283 ptr@372770 str@3b0da4  Ribbit
+1284 ptr@372774 str@3b0dab  Level Down
+1285 ptr@372778 str@3b0db6  Flee
+1286 ptr@37277c str@3b0dbb  Stalker Technique
+1287 ptr@372780 str@3b0dcd  Biblos Technique
+1288 ptr@372784 str@3b0dde  Wrong Way
+1289 ptr@372788 str@3b0de8  Grand Cross
+128a ptr@37278c str@3b0df4  Delta Attack
+128b ptr@372790 str@3b0e01  Interceptor
+128c ptr@372794 str@3b0e0d  Barrier Change
+128d ptr@372798 str@3b0e1c  Re<26>Form
+128e ptr@37279c str@3b0e24  Wind Slash
+128f ptr@3727a0 str@3b0e2f  Invincibility
+1290 ptr@3727a4 str@3b0e3d  Search
+1291 ptr@3727a8 str@3b0e44  <37><3f><3f> Gs
+1292 ptr@3727ac str@3b0e4b  <38>anish
+1293 ptr@3727b0 str@3b0e52  Reaper's Sword
+1294 ptr@3727b4 str@3b0e61  Punishment
+1295 ptr@3727b8 str@3b0e6c  Blaster
+1296 ptr@3727bc str@3b0e74  Beak 
+1297 ptr@3727c0 str@3b0e7a  Embrace
+1298 ptr@3727c4 str@3b0e82  Spore
+1299 ptr@3727c8 str@3b0e88  Poison Breath
+129a ptr@3727cc str@3b0e96  Danse Macabre
+129b ptr@3727d0 str@3b0ea4  <41>ombie Powder
+129c ptr@3727d4 str@3b0eb2  <41>ombie Breath
+129d ptr@3727d8 str@3b0ec0  Paraclete
+129e ptr@3727dc str@3b0eca  Entice
+129f ptr@3727e0 str@3b0ed1  Entangle
+12a0 ptr@3727e4 str@3b0eda  Rainbow Wind
+12a1 ptr@3727e8 str@3b0ee7  Dancehall Daze
+12a2 ptr@3727ec str@3b0ef6  Gamma Ray
+12a3 ptr@3727f0 str@3b0f00  White Hole
+12a4 ptr@3727f4 str@3b0f0b  Needle
+12a5 ptr@3727f8 str@3b0f12  Maelstrom
+12a6 ptr@3727fc str@3b0f1c  Bone
+12a7 ptr@372800 str@3b0f21  Tail Screw
+12a8 ptr@372804 str@3b0f2c  Digestive Acid
+12a9 ptr@372808 str@3b0f3b  Rocket Punch
+12aa ptr@37280c str@3b0f48  Mustard Bomb
+12ab ptr@372810 str@3b0f55  Almagest
+12ac ptr@372814 str@3b0f5e  <44>uicksand
+12ad ptr@372818 str@3b0f68  Atomic Ray
+12ae ptr@37281c str@3b0f73  Frostbite
+12af ptr@372820 str@3b0f7d  Ice Storm
+12b0 ptr@372824 str@3b0f87  Frost
+12b1 ptr@372828 str@3b0f8d  Electrocute
+12b2 ptr@37282c str@3b0f99  Earth Shaker
+12b3 ptr@372830 str@3b0fa6  <41>antetsuken
+12b4 ptr@372834 str@3b0fb2  Tidal Wave
+12b5 ptr@372838 str@3b0fbd  Mega Flare
+12b6 ptr@37283c str@3b0fc8  Dischord
+12b7 ptr@372840 str@3b0fd1  Web
+12b8 ptr@372844 str@3b0fd5  Slimer
+12b9 ptr@372848 str@3b0fdc  Earthquake
+12ba ptr@37284c str@3b0fe7  Attack
+12bb ptr@372850 str@3b0fee  Panacea
+12bc ptr@372854 str@3b0ff6  Image
+12bd ptr@372858 str@3b0ffc  Breath Wing
+12be ptr@37285c str@3b1008  Blaze
+12bf ptr@372860 str@3b100e  Lightning
+12c0 ptr@372864 str@3b1018  Wave Cannon
+12c1 ptr@372868 str@3b1024  Chain Detonation
+12c2 ptr@37286c str@3b1035  Status Recovery
+12c3 ptr@372870 str@3b1045  Senescent Beam
+12c4 ptr@372874 str@3b1054  Giga Flare
+12c5 ptr@372878 str@3b105f  Encircle
+12c6 ptr@37287c str@3b1068  Wormhole
+12c7 ptr@372880 str@3b1071  Possess
+12c8 ptr@372884 str@3b1079  Reverse Polarity
+12c9 ptr@372888 str@3b108a  Magnet
+12ca ptr@37288c str@3b1091  Mirror
+12cb ptr@372890 str@3b1098  <3c>ump
+12cc ptr@372894 str@3b109d  Banish
+12cd ptr@372898 str@3b10a4  Hurricane
+12ce ptr@37289c str@3b10ae  Evil Eye
+12cf ptr@3728a0 str@3b10b7  Item
+12d0 ptr@3728a4 str@3b10bc  Item
+12d1 ptr@3728a8 str@3b10c1  Item
+12d2 ptr@3728ac str@3b10c6  Item
+12d3 ptr@3728b0 str@3b10cb  Item
+12d4 ptr@3728b4 str@3b10d0  Item
+12d5 ptr@3728b8 str@3b10d5  Item
+12d6 ptr@3728bc str@3b10da  Drain Touch
+12d7 ptr@3728c0 str@3b10e6  Dark Haze
+12d8 ptr@3728c4 str@3b10f0  Deep Freeze
+12d9 ptr@3728c8 str@3b10fc  Evil Mist
+12da ptr@3728cc str@3b1106  Meltdown
+12db ptr@3728d0 str@3b110f  Hellwind
+12dc ptr@3728d4 str@3b1118  Chaos Drive
+12dd ptr@3728d8 str@3b1124  Curse
+12de ptr@3728dc str@3b112a  Dark Flare
+12df ptr@3728e0 str@3b1135  Doomsday
+12e0 ptr@3728e4 str@3b113e  First Rank
+12e1 ptr@3728e8 str@3b1149  Second Rank
+12e2 ptr@3728ec str@3b1155  Third Rank

@@ -1,0 +1,27 @@
+# job ID | name (text ID = 0xE0D+ID) | ptr addr | string addr   (job id is struct byte +1; 0x19 = Freelancer/none)
+00  Knight         ptr 371598  str 3ABC62
+01  Monk           ptr 37159C  str 3ABC69
+02  Thief          ptr 3715A0  str 3ABC6E
+03  Dragoon        ptr 3715A4  str 3ABC74
+04  Ninja          ptr 3715A8  str 3ABC7C
+05  Samurai        ptr 3715AC  str 3ABC82
+06  Berserker      ptr 3715B0  str 3ABC8A
+07  Ranger         ptr 3715B4  str 3ABC94
+08  Mystic Knight  ptr 3715B8  str 3ABC9B
+09  White Mage     ptr 3715BC  str 3ABCA9
+0A  Black Mage     ptr 3715C0  str 3ABCB4
+0B  Time Mage      ptr 3715C4  str 3ABCBF
+0C  Summoner       ptr 3715C8  str 3ABCC9
+0D  Blue Mage      ptr 3715CC  str 3ABCD2
+0E  Red Mage       ptr 3715D0  str 3ABCDC
+0F  Beastmaster    ptr 3715D4  str 3ABCE5
+10  Chemist        ptr 3715D8  str 3ABCF1
+11  Geomancer      ptr 3715DC  str 3ABCF9
+12  Bard           ptr 3715E0  str 3ABD03
+13  Dancer         ptr 3715E4  str 3ABD08
+14  Necromancer    ptr 3715E8  str 3ABD0F
+15  Oracle         ptr 3715EC  str 3ABD1B
+16  Cannoneer      ptr 3715F0  str 3ABD22
+17  Gladiator      ptr 3715F4  str 3ABD2C
+18  Mime           ptr 3715F8  str 3ABD36
+19  Freelancer     ptr 3715FC  str 3ABD3B

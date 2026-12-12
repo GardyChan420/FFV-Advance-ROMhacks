@@ -1,0 +1,81 @@
+run 600
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 90
+key 1 4
+run 300
+bp 080e6ba4
+bp 0870b05e
+key 20 14
+key 20 14
+key 40 14
+key 80 14
+key 10 14
+key 10 14
+key 80 14
+key 40 14
+key 20 14
+key 20 14
+key 80 14
+key 80 14
+key 80 14
+key 20 14
+key 20 14
+key 20 14
+key 80 14
+key 10 14
+key 10 14
+key 20 14
+key 10 14
+key 40 14
+key 10 14
+key 40 14
+key 80 14
+key 80 14
+key 80 14
+key 80 14
+key 80 14
+key 20 14
+key 40 14
+key 10 14
+key 10 14
+key 20 14
+key 80 14
+key 20 14
+key 40 14
+key 80 14
+key 40 14
+key 80 14
+key 80 14
+key 40 14
+key 80 14
+key 20 14
+key 40 14
+key 10 14
+key 40 14
+key 20 14
+key 40 14
+key 10 14
+key 1 4
+run 20
+key 1 4
+run 20
+key 1 4
+run 60
+dump 0202af00 8
+shot dm1.ppm
+run 40
+run 40
+shot dn1.ppm
+run 40
+shot dn2.ppm
+dump 0202af00 8
